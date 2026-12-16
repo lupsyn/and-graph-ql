@@ -9,7 +9,7 @@ android {
 }
 
 dependencies {
-    api("androidx.core:core-ktx:1.12.0")
+    api("androidx.core:core-ktx:1.20.0")
     api(libs.kotlinCoroutines)
 
     api(libs.mulogging)
